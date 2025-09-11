@@ -1,0 +1,2 @@
+name = 'kopano'
+print(name)
